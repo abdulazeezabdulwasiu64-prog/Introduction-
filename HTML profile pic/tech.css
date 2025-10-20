@@ -1,0 +1,82 @@
+
+body{
+  background-color: blanchedalmond;
+  margin: 0;
+}
+
+.welcome{
+  background-color: greenyellow;
+  text-align: center;
+  padding: 10px;
+  color: white;
+}
+.navigation{
+ padding: 10px;
+ background-color: black;
+ color: white;
+ letter-spacing: 1px;
+text-align: center;
+ gap: 20px;
+}
+
+
+.abouttheevent{
+  background-color: rgb(123, 216, 216);
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px 80px;
+}
+.abouttheevent h2,
+.event h2,
+.contact h2{
+  color: red;
+}
+
+.event{
+  padding: 10px;
+  background-color: azure;
+  margin: 10px 80px; 
+  border-radius:10px;
+}
+table th{
+  background-color: rgb(226, 219, 233);
+  text-align: left;
+}
+table{
+  width: 100%;
+  border: 2px solid rgb(226, 219, 233);
+  border-collapse: collapse;
+}
+table td, th{
+  border: 2px solid red;
+  padding: 5px;
+}
+
+
+.contact{
+  background-color: rgb(192, 112, 14);
+  margin: 10px 80px;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+form label{
+  display: block;
+  margin-bottom: 10px;
+  width: 100%;
+}
+form input,
+textarea,
+button{
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  border: 2px solid black;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+button:hover{
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
